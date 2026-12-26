@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>西森 市直 | Itsuki Nishimori — Portfolio</title>
+  <meta name="description" content="西森 市直（しがない大学生2004）の自己紹介・ポートフォリオサイト。陸上競技・テクノロジー・言語化をテーマに活動しています。" />
+
+  <!-- Google Fonts: Noto Sans JP -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ========================
+       ヘッダー / ナビゲーション
+       ======================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="トップへ戻る">
+        I. Nishimori
+      </a>
+
+      <!-- モバイル用メニューボタン -->
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="メニューを開く"
+        aria-expanded="false"
+        aria-controls="global-nav"
+      >
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </button>
+
+      <nav class="global-nav" id="global-nav" aria-label="メインナビゲーション">
+        <a href="#about">About</a>
+        <a href="#track">Track &amp; Field</a>
+        <a href="#apps">Apps</a>
+        <a href="#writing">Writing</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================
+         1. ヒーローセクション
+         編集ガイド：氏名・note URL・ハンドル・キャッチコピーをここで変更できます
+         ======================== -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="hero-handle">しがない大学生2004</p>
+
+        <h1 class="hero-name">
+          西森 市直
+          <span class="hero-name-en">Itsuki Nishimori</span>
+        </h1>
+
+        <!-- 氏名のすぐ下に配置する note リンクボタン -->
+        <div class="hero-note-action">
+          <!-- ▼ noteアカウントURLを変更する場合は href を編集してください -->
+          <a
+            href="https://note.com/itsuki_0508"
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3zM5 5h6v2H7v10h10v-4h2v6H5V5z" />
+            </svg>
+            note：https://note.com/itsuki_0508
+          </a>
+        </div>
+
+        <p class="hero-tagline">
+          自分の心に嘘をつかない
+          <span class="tagline-sep" aria-hidden="true">/</span>
+          スポーツ × テクノロジー × 言語化
+        </p>
+
+        <!-- セクションへのナビゲーションリンク -->
+        <nav class="hero-nav" aria-label="セクション一覧">
+          <a href="#about" class="hero-nav-link">About</a>
+          <a href="#track" class="hero-nav-link">Track &amp; Field</a>
+          <a href="#apps" class="hero-nav-link">Apps</a>
+          <a href="#writing" class="hero-nav-link">Writing</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ========================
+         2. About（自己紹介）
+         編集ガイド：段落を追加・編集する場合は <p> タグを変更してください
+         ======================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-label">About</p>
+          <h2 class="section-title">自己紹介</h2>
+        </div>
+
+        <div class="about-card fade-in">
+          <p>
+            中学から大学まで10年間、陸上競技の長距離に取り組んできました。大学では駅伝部に所属し、日々の練習だけでなく、sRPEやACWRを用いたトレーニング負荷管理にも関心を持っています。
+          </p>
+          <p>
+            2027年春からは約1年間、ポーランド（ワルシャワ拠点）で生活・活動する予定です。
+          </p>
+          <p>
+            30歳での起業・独立を目指し、日々の英語学習、読書、AIを活用したWebアプリ開発、文章執筆を継続しています。
+          </p>
+
+          <!-- キーワードタグ（必要に応じて増減できます） -->
+          <ul class="keyword-list" aria-label="関心テーマ">
+            <li>長距離走・駅伝</li>
+            <li>sRPE / ACWR</li>
+            <li>ポーランド滞在予定（2027年春〜）</li>
+            <li>AI × Webアプリ開発</li>
+            <li>言語化・読書</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         3. Track & Field（陸上競技・自己ベスト＆経歴）
+         編集ガイド：
+         - 「?」が付いた記録（3000m公認 / 10000m / 10kmロード）は、正確な記録が確認できたら書き換えてください
+         - 種目や経歴を追加する場合は、同じ構造のブロックをコピーして編集してください
+         ======================== -->
+    <section class="section section-alt" id="track">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-label">Track &amp; Field</p>
+          <h2 class="section-title">陸上競技</h2>
+        </div>
+
+        <!-- 自己ベスト（Personal Best） -->
+        <div class="subsection fade-in">
+          <h3 class="subsection-title">自己ベスト（Personal Best）</h3>
+          <div class="pb-table-wrap">
+            <table class="pb-table">
+              <thead>
+                <tr>
+                  <th scope="col">種目</th>
+                  <th scope="col">タイム</th>
+                  <th scope="col">学年</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="pb-event">1500m</td>
+                  <td class="pb-time">4分05秒11</td>
+                  <td class="pb-date">中学3年</td>
+                </tr>
+
+                <!-- ▼ 要確認：正確なタイムが確定したら「8分47秒?」を書き換えてください -->
+                <tr>
+                  <td class="pb-event">3000m公認</td>
+                  <td class="pb-time">8分47秒?</td>
+                  <td class="pb-date">高校3年</td>
+                </tr>
+
+                <tr>
+                  <td class="pb-event">3000m非公認</td>
+                  <td class="pb-time">8分38秒</td>
+                  <td class="pb-date">大学4年</td>
+                </tr>
+
+                <tr>
+                  <td class="pb-event">5000m</td>
+                  <td class="pb-time">14分28秒13</td>
+                  <td class="pb-date">高校2年</td>
+                </tr>
+
+                <!-- ▼ 要確認：正確なタイムが確定したら「31分06秒?」を書き換えてください -->
+                <tr>
+                  <td class="pb-event">10000m</td>
+                  <td class="pb-time">31分06秒?</td>
+                  <td class="pb-date">大学1年</td>
+                </tr>
+
+                <!-- ▼ 要確認：正確なタイムが確定したら「31分30秒?」を書き換えてください -->
+                <tr>
+                  <td class="pb-event">10kmロード</td>
+                  <td class="pb-time">31分30秒?</td>
+                  <td class="pb-date">高校3年</td>
+                </tr>
+
+                <tr>
+                  <td class="pb-event">ハーフマラソン</td>
+                  <td class="pb-time">66分36秒</td>
+                  <td class="pb-date">大学4年</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 競技経歴（History）タイムライン -->
+        <div class="subsection fade-in">
+          <h3 class="subsection-title">競技経歴（History）</h3>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-content">
+                <p class="timeline-period">中学時代</p>
+                <p class="timeline-text">1500mで4分05秒11を記録。</p>
+              </div>
+            </li>
+
+            <!-- ▼ 要確認：3000m公認・10kmロードの「?」を正確な記録に更新できます -->
+            <li class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-content">
+                <p class="timeline-period">高校時代</p>
+                <p class="timeline-text">
+                  5000m自己ベスト（14分28秒13／高校2年）、3000m公認（8分47秒?／高校3年）、10kmロード（31分30秒?／高校3年）。
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-content">
+                <p class="timeline-period">大学時代（2023年〜2026年）</p>
+                <p class="timeline-text">大学の駅伝部にて長距離競技に取り組む。</p>
+              </div>
+            </li>
+
+            <li class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-content">
+                <p class="timeline-period">今後（2027年〜）</p>
+                <p class="timeline-text">
+                  トレイルランニング（六甲トレイルラン出場予定）など、新たな挑戦を継続。
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         4. Apps & Tools（これまで作ったアプリ）
+         編集ガイド：
+         - 新しいアプリを追加する場合は <article class="app-card"> ブロックをコピーしてください
+         - note記事URLが未設定のカードには、コメントアウトしたボタンのひな形を用意しています
+         ======================== -->
+    <section class="section" id="apps">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-label">Apps &amp; Tools</p>
+          <h2 class="section-title">これまで作ったアプリ</h2>
+        </div>
+
+        <div class="apps-grid">
+          <!-- アプリ1：読書メモ生成アプリ -->
+          <article class="app-card fade-in">
+            <div class="app-card-body">
+              <h3 class="app-title">読書メモ生成アプリ</h3>
+              <p class="app-desc">
+                自分のGemini APIキーを使って読書メモを5項目で構造化し、読書リスト管理やバックアップができるブラウザ完結型Webアプリ。
+              </p>
+            </div>
+            <div class="app-actions">
+              <!-- ▼ アプリURLを差し替える場合は href を編集してください -->
+              <a
+                href="https://itsuki113.github.io/reading-memo/"
+                class="btn btn-primary btn-sm"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                アプリを開く
+              </a>
+              <!-- ▼ 解説note記事を公開したらコメントを外してURLを差し替えてください
+              <a
+                href="https://note.com/itsuki_0508/n/XXXXXXXXX"
+                class="btn btn-secondary btn-sm"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                解説noteを読む
+              </a>
+              -->
+            </div>
+          </article>
+
+          <!-- アプリ2：AIレポート選考システム -->
+          <article class="app-card fade-in">
+            <div class="app-card-body">
+              <h3 class="app-title">AIレポート選考システム</h3>
+              <p class="app-desc">
+                講義のリアクションペーパーをAIで評価・スクリーニングするWebアプリ。
+              </p>
+            </div>
+            <div class="app-actions">
+              <!-- ▼ アプリURLを差し替える場合は href を編集してください -->
+              <a
+                href="https://itsuki113.github.io/ai-report-screening/"
+                class="btn btn-primary btn-sm"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                アプリを開く
+              </a>
+              <!-- ▼ 解説note記事を公開したらコメントを外してURLを差し替えてください
+              <a
+                href="https://note.com/itsuki_0508/n/XXXXXXXXX"
+                class="btn btn-secondary btn-sm"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                解説noteを読む
+              </a>
+              -->
+            </div>
+          </article>
+
+          <!-- アプリ3：AI自己PR作成・評価アプリ -->
+          <article class="app-card fade-in">
+            <div class="app-card-body">
+              <h3 class="app-title">AI自己PR作成・評価アプリ</h3>
+              <p class="app-desc">
+                自己分析や自己PRの言語化を支援するWebアプリ。
+              </p>
+            </div>
+            <div class="app-actions">
+              <!-- ▼ アプリURLを差し替える場合は href を編集してください -->
+              <a
+                href="https://voracious-prime-path-port.base44.app"
+                class="btn btn-primary btn-sm"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                アプリを開く
+              </a>
+              <!-- ▼ 解説note記事URLを差し替える場合は href を編集してください -->
+              <a
+                href="https://note.com/itsuki_0508/n/n403d7baa2573"
+                class="btn btn-secondary btn-sm"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                解説noteを読む
+              </a>
+            </div>
+          </article>
+
+          <!-- アプリ4：プレゼン評価（プレゼンスコアリング） -->
+          <article class="app-card fade-in">
+            <div class="app-card-body">
+              <h3 class="app-title">プレゼン評価（プレゼンスコアリング）</h3>
+              <p class="app-desc">
+                プレゼン内容を多角的に評価・フィードバックする仕組み。詳細や使い方はnote記事で公開。
+              </p>
+            </div>
+            <div class="app-actions">
+              <!-- ▼ 公開アプリURLができた場合はここにボタンを追加できます -->
+              <!-- ▼ 解説note記事URLを差し替える場合は href を編集してください -->
+              <a
+                href="https://note.com/itsuki_0508/n/n18a0df3b0051"
+                class="btn btn-secondary btn-sm"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                解説noteを読む
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         5. Writing & Social（note・発信活動）
+         編集ガイド：SNSを追加する場合は .social-card を並べるグリッドへ拡張できます
+         ======================== -->
+    <section class="section section-alt" id="writing">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-label">Writing &amp; Social</p>
+          <h2 class="section-title">発信活動</h2>
+        </div>
+
+        <article class="social-card fade-in">
+          <div class="social-card-content">
+            <p class="social-platform">note</p>
+            <h3 class="social-title">しがない大学生2004（itsuki_0508）</h3>
+            <p class="social-desc">
+              エッセイ、書評、週次レビュー、詩、AI活用の記録などを発信。
+            </p>
+          </div>
+          <!-- ▼ noteアカウントURLを変更する場合は href を編集してください -->
+          <a
+            href="https://note.com/itsuki_0508"
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            noteを見る
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================
+       6. フッター
+       ======================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="copyright">&copy; 2026 Itsuki Nishimori</p>
+      <a href="#top" class="back-to-top">トップへ戻る</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
