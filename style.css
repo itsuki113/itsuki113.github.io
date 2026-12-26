@@ -211,6 +211,13 @@ a {
   transform: translateY(-1px);
 }
 
+.btn-disabled {
+  background-color: var(--color-bg-alt);
+  color: var(--color-text-muted);
+  border: 1px dashed var(--color-border);
+  cursor: default;
+}
+
 .icon {
   width: 16px;
   height: 16px;
