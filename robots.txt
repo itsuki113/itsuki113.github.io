@@ -1,2 +1,5 @@
 User-agent: *
+Allow: /runner-personality-test/
 Disallow: /
+
+Sitemap: https://itsuki113.github.io/runner-personality-test/sitemap.xml
