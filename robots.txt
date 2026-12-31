@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /runner-personality-test/
+Allow: /hakone-ekiden-pwa/
 Disallow: /
 
 Sitemap: https://itsuki113.github.io/runner-personality-test/sitemap.xml
+Sitemap: https://itsuki113.github.io/hakone-ekiden-pwa/sitemap.xml
